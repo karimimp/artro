@@ -54,7 +54,7 @@ This guide explains how to start the app on a Windows computer. You only need to
    python -m streamlit run Home.py
    ```
 3. Your web browser should open automatically to the app (usually `http://localhost:8501`). If it does not open on its own, copy the `http://localhost:8501` address shown in the terminal and paste it into your browser.
-4. Use the left sidebar to pick **Home**, **Emergency**, or **Non-Emergency**, then select a calculator from the dropdown menu.
+4. Use the left sidebar to pick **Home**, **Emergency**, **Non-Emergency**, or **Anesthesia**, then select a calculator from the dropdown menu where available.
 
 ---
 

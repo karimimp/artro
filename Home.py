@@ -7,7 +7,6 @@ st.set_page_config(
 
 st.title("Artro Calculators")
 st.write(
-    "Select a page from the sidebar to open either the **Emergency** or "
-    "**Non-Emergency** calculators. Each page includes a dropdown menu to "
-    "switch between calculators."
+    "Select a page from the sidebar to open the **Emergency**, "
+    "**Non-Emergency**, or **Anesthesia** page."
 )
